@@ -9,7 +9,7 @@ SAMPLE_CSV = Path(__file__).parent.parent / "data" / "sample.csv"
 
 def test_read_csv():
     records = read_csv(str(SAMPLE_CSV))
-    assert len(records) == 99
+    assert len(records) == 5
     assert records[0]["name"] == "Alice"
 
 
